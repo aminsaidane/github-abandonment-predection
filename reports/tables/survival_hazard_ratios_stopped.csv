@@ -1,0 +1,14 @@
+feature,label,coef,hazard_ratio,hr_low,hr_high,excludes_one,alone_hazard_ratio,sign_flips_vs_alone,share_boot_same_sign
+days_since_last_commit_6m,Days since the last commit (at month 6),0.11431,1.1211,1.05498,1.18823,True,1.2859,False,1.0
+commits_6m,Commits in the first 6 months,0.07742,1.08049,1.00252,1.15154,True,0.84216,True,0.976
+contributors_6m,Contributors,0.07022,1.07275,0.99713,1.15135,False,0.86204,True,0.964
+forks_6m,Forks,0.06939,1.07185,1.0204,1.12494,True,0.95231,True,0.998
+prs_opened_6m,Pull requests opened,-0.00095,0.99906,0.92812,1.08584,False,0.82202,False,0.514
+nonowner_contributors_6m,Contributors other than the owner,-0.00226,0.99775,0.91754,1.08594,False,0.82081,False,0.536
+issues_opened_6m,Issues opened,-0.0233,0.97696,0.90981,1.038,False,0.84114,False,0.762
+precreation_commits,Commits before creation (imported history),-0.05634,0.94522,0.90423,0.98435,True,0.90191,False,0.996
+commits_last_30d_6m,Commits in the last 30 days of the window,-0.06959,0.93278,0.87718,0.98543,True,0.79509,False,0.99
+issues_prs_closed_6m,Issues and PRs closed,-0.07384,0.92882,0.85223,1.00507,False,0.80343,False,0.964
+external_issue_authors_6m,People other than the owner who opened issues or PRs,-0.0803,0.92284,0.85945,1.0112,False,0.82443,False,0.954
+active_weeks_6m,Active weeks (out of 26),-0.10525,0.9001,0.84323,0.96655,True,0.78188,False,0.998
+is_org,Owned by an organization,-0.11185,0.89418,0.84809,0.94296,True,0.81717,False,1.0

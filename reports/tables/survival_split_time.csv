@@ -1,0 +1,6 @@
+feature,label,hr_before_age2,hr_after_age2
+days_since_last_commit_6m,Days since the last commit (at month 6),1.52518,1.10885
+is_org,Owned by an organization,0.84446,0.89542
+external_issue_authors_6m,People other than the owner who opened issues or PRs,0.85991,0.94944
+active_weeks_6m,Active weeks (out of 26),0.85484,0.93175
+contributors_6m,Contributors,1.08351,1.04218

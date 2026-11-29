@@ -1,0 +1,10 @@
+risk_group,horizon,n,n_at_risk,observed_survival,predicted_survival
+lower risk,2 years,341,278,0.81525,0.72585
+lower risk,3 years,341,234,0.72192,0.63682
+lower risk,5 years,341,133,0.49648,0.48052
+middle,2 years,307,164,0.53094,0.49862
+middle,3 years,307,116,0.40581,0.37407
+middle,5 years,307,65,0.24124,0.20012
+higher risk,2 years,337,107,0.31454,0.33939
+higher risk,3 years,337,75,0.23714,0.21697
+higher risk,5 years,337,35,0.12274,0.08168

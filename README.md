@@ -59,6 +59,7 @@ Run everything from the repository root.
 | 10 | Snapshot model (lifetime counts, kept for comparison) | `python -m src.train`, then `python -m src.evaluate` | → `models/best_model.pkl`, `reports/` |
 | 11 | Final model: freeze on the training split, then one-shot test evaluation | `python -m src.final_evaluate --fit`, then `--evaluate` (`--dry-run` checks the code without touching the test split) | `pipeline3_output.csv` → `reports/final_*`, `models/final_model.pkl` |
 | 12 | Interpretation: coefficients with bootstrap intervals, SHAP, written findings (training split only) | `python -m src.interpret` | → `reports/interpretation.md`, `reports/tables/interpretation_*.csv`, `reports/figures/interp_*.png` |
+| 13 | Survival analysis: Cox model with a month-6 landmark, hazard ratios, C-index, written findings | `python -m src.survival` | `pipeline3_output.csv`, `final_model.pkl` → `reports/survival.md`, `reports/survival_summary.json`, `reports/tables/survival_*.csv`, `reports/figures/survival_*.png` |
 
 Once `data/early_activity.csv` exists, `pipelines/workflow.hwf` runs steps 3 and 5 in a single click.
 
