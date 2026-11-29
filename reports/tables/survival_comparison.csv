@@ -1,0 +1,4 @@
+score,c_index,c_low,c_high,roc_auc_abandoned
+Cox score,0.71503,0.69666,0.73498,0.77112
+Classifier (logistic regression),0.70919,0.69091,0.72902,0.77892
+Single rule: days since last commit,0.71735,0.69603,0.73912,0.73711

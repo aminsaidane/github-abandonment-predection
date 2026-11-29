@@ -1,0 +1,85 @@
+{
+  "n_train": 3936,
+  "n_test": 985,
+  "events_train": 3304,
+  "events_test": 827,
+  "reference_language": "python",
+  "median_followup_days_after_month6": 634.0,
+  "penalizer": 0.1,
+  "cv_table": [
+    {
+      "penalizer": 0.0,
+      "cv_c_index": 0.7127,
+      "cv_sd": 0.00811
+    },
+    {
+      "penalizer": 0.003,
+      "cv_c_index": 0.71278,
+      "cv_sd": 0.00803
+    },
+    {
+      "penalizer": 0.01,
+      "cv_c_index": 0.71293,
+      "cv_sd": 0.008
+    },
+    {
+      "penalizer": 0.03,
+      "cv_c_index": 0.71327,
+      "cv_sd": 0.0077
+    },
+    {
+      "penalizer": 0.1,
+      "cv_c_index": 0.71356,
+      "cv_sd": 0.0074
+    },
+    {
+      "penalizer": 0.3,
+      "cv_c_index": 0.7133,
+      "cv_sd": 0.0069
+    },
+    {
+      "penalizer": 1.0,
+      "cv_c_index": 0.71044,
+      "cv_sd": 0.00654
+    }
+  ],
+  "bootstrap_converged": 500,
+  "language_lr_test": {
+    "lr_stat": 51.15440588803176,
+    "df": 16,
+    "p_value": 1.4986023334175882e-05
+  },
+  "comparison_diff_ci": {
+    "Cox score - Classifier (logistic regression)": [
+      -0.00046848235568181505,
+      0.012120821223566827
+    ],
+    "Cox score - Single rule: days since last commit": [
+      -0.01446587341934745,
+      0.009286724962383912
+    ]
+  },
+  "train_c_index_in_sample": 0.7175590511443428,
+  "stratified_by_period": {
+    "max_abs_log_hr_change": 0.02915553056748163,
+    "feature_of_max_change": "prs_opened_6m",
+    "corr_of_coefficients": 0.9959651269339239
+  },
+  "split_time": {
+    "events_before_age2": 1823,
+    "events_after_age2": 1481,
+    "repos_after_age2": 2111
+  },
+  "alt_clock": {
+    "n_train": 2481,
+    "n_test": 622,
+    "share_kept_train": 0.6303353658536586,
+    "events_train": 1849,
+    "penalizer": 0.03,
+    "test_c_index": 0.6011786740526986,
+    "c_low": 0.5721781424880711,
+    "c_high": 0.6300956696920282,
+    "single_rule_c_index": 0.5830013482762197,
+    "corr_coef_with_main": 0.8044608721932609
+  }
+}
